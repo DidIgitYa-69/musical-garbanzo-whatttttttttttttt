@@ -1,0 +1,27 @@
+<html>
+<head>
+    <title>Javascript And stuff</title>
+</head>
+<body>
+    <p id="firstyearsorcerer"></p>
+    <p id="specialgradesorcerer"></p>
+    <script>
+        class student {
+            constructer(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+            }
+        }
+        firstyearsorcerer = new student("Itadori", 2003);
+        document.getElementById("firstyearsorcerer").innerHTML = "My name is " + firstyearsorcerer.name + ". the great srcerer was born in " + firstyearsorcerer.year + ". his age is " + firstyearsorcerer.age();
+
+        specialgradesorcerer = new student("Satoru", 1989);
+        document.getElementById("specialgradesorcerer").innerHTML = "My name is " + specialgradesorcerer.name + ". the great srcerer was born in " + specialgradesorcerer.year + ". his age is " + specialgradesorcerer.age();
+
+    </script>
+</body>
+</html>
